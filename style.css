@@ -1,0 +1,71 @@
+/* DARK MODE BACKGROUND */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0b0b0b;     /* deep black */
+    color: #e6e6e6;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* DEVIL ANIMATION IN BACKGROUND */
+.devil-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* behind everything */
+    overflow: hidden;
+    opacity: 0.15; /* light visibility */
+}
+
+.devil {
+    position: absolute;
+    font-size: 150px;
+    animation: floatDevil 10s infinite ease-in-out alternate;
+    color: red;
+    filter: drop-shadow(0 0 25px red);
+}
+
+@keyframes floatDevil {
+    0% {
+        transform: translate(-50px, -50px) scale(1);
+        opacity: 0.3;
+    }
+    50% {
+        transform: translate(50vw, 20vh) scale(1.2);
+        opacity: 0.5;
+    }
+    100% {
+        transform: translate(80vw, 60vh) scale(1);
+        opacity: 0.3;
+    }
+}
+
+/* WHITE CARDS FOR CONTENT */
+section {
+    background: #1a1a1a;
+    padding: 25px;
+    margin: 25px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+/* HEADER */
+header {
+    background: #111;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid #333;
+    color: #fff;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-top: 2px solid #333;
+}
